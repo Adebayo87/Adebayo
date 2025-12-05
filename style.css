@@ -1,0 +1,17 @@
+.MOTHER{display: flex;
+align-items: center;
+justify-content: space-around; background-color:pink;}
+
+h1{color: rgb(247, 4, 4);}
+section{color: brown;}
+video{width: 350px; height: 200px;background-color: pink;white-space-collapse: break-spaces; grid-row: 350px;}
+h2{text-align: center;}
+.h1{color: red;background-color: pink;}
+h1{font-style: italic;}
+img{width: 350px; height: 200px;background-color: pink;}
+
+@media (max-width: 480px) { body{background-color: blue;}}
+
+
+
+
